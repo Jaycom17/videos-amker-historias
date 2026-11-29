@@ -1,0 +1,29 @@
+{
+  "id": "hija",
+  "title": "Mi suegra me quitó a mi hija",
+  "description": "Mi suegra me acusó de no ser el padre de mi hija el mismo día del entierro de mi esposa. Me sacó de la casa y me prohibió verla. Cinco años después, mi hija apareció en mi taller con una carta que su madre había escondido. Historia de ficción. Contenido generado con IA.",
+  "hashtags": [
+    "#historia",
+    "#storytime",
+    "#familia",
+    "#padrehija",
+    "#suegra",
+    "#justicia",
+    "#drama",
+    "#ficcion"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "durationSec": 433.6,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "voice": "es-MX-JorgeNeural",
+  "provider": "edge",
+  "files": {
+    "video": "hija.mp4",
+    "cover": "cover-9x16.png",
+    "poster": "poster.png",
+    "srt": "hija.srt",
+    "vtt": "hija.vtt"
+  },
+  "generatedAt": "2026-11-28T01:40:59.419Z"
+}

@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "id": "hija",
+  "title": "Mi suegra me quitó a mi hija",
+  "genre": "family-drama",
+  "narrator": "male",
+  "audio": {
+    "provider": "edge",
+    "voice": "es-MX-JorgeNeural",
+    "rate": "+22%",
+    "pitch": "+0Hz",
+    "music": true,
+    "musicVolume": 0.42,
+    "sfx": true,
+    "tailSeconds": 1.4
+  },
+  "style": {
+    "look": "warm-editorial",
+    "accent": "#E8A45C",
+    "accentAlt": "#C05B3F",
+    "text": "#FFF7EA",
+    "outline": "#2A1A12",
+    "paper": "#F4E8D6",
+    "ink": "#2E211B",
+    "grain": 0.08,
+    "vignette": 0.5,
+    "kicker": "HISTORIA DE FAMILIA"
+  },
+  "cta": "¿Qué habrías hecho tú?",
+  "hashtags": [
+    "#storytime",
+    "#historiafamiliar",
+    "#padrehija",
+    "#suegra",
+    "#justicia",
+    "#ficcion",
+    "#drama"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "cover": {
+    "image": "cover.jpg",
+    "title": "Mi hija",
+    "subtitle": "y la carta de su madre"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "to": 0,
+      "fromWord": 0,
+      "visual": {
+        "src": "01-funeral.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "whoosh",
+      "toWord": 38
+    },
+    {
+      "id": "contexto",
+      "from": 0,
+      "to": 0,
+      "fromWord": 39,
+      "visual": {
+        "src": "02-taller.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 49
+    },
+    {
+      "id": "enfermedad",
+      "from": 0,
+      "to": 0,
+      "fromWord": 50,
+      "visual": {
+        "src": "03-carla.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 187
+    },
+    {
+      "id": "funeral",
+      "from": 0,
+      "to": 0,
+      "fromWord": 188,
+      "visual": {
+        "src": "04-cementerio.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 228
+    },
+    {
+      "id": "acusacion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 229,
+      "visual": {
+        "src": "05-adn.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 309
+    },
+    {
+      "id": "perdida",
+      "from": 0,
+      "to": 0,
+      "fromWord": 310,
+      "visual": {
+        "src": "06-documentos.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 374
+    },
+    {
+      "id": "colegio",
+      "from": 0,
+      "to": 0,
+      "fromWord": 375,
+      "visual": {
+        "src": "07-colegio.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 494
+    },
+    {
+      "id": "cartas",
+      "from": 0,
+      "to": 0,
+      "fromWord": 495,
+      "visual": {
+        "src": "08-cartas.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 596
+    },
+    {
+      "id": "cinco-anos",
+      "from": 0,
+      "to": 0,
+      "fromWord": 597,
+      "visual": {
+        "src": "09-taller-noche.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 602
+    },
+    {
+      "id": "reencuentro",
+      "from": 0,
+      "to": 0,
+      "fromWord": 603,
+      "visual": {
+        "src": "10-luna.jpg",
+        "motion": "pull"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 781
+    },
+    {
+      "id": "carta",
+      "from": 0,
+      "to": 0,
+      "fromWord": 782,
+      "visual": {
+        "src": "11-carta.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 864
+    },
+    {
+      "id": "verdad",
+      "from": 0,
+      "to": 0,
+      "fromWord": 865,
+      "visual": {
+        "src": "12-adn-real.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 885
+    },
+    {
+      "id": "abogada",
+      "from": 0,
+      "to": 0,
+      "fromWord": 886,
+      "visual": {
+        "src": "13-abogada.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 899
+    },
+    {
+      "id": "grabacion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 900,
+      "visual": {
+        "src": "14-grabacion.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "phone",
+      "toWord": 944
+    },
+    {
+      "id": "juicio",
+      "from": 0,
+      "to": 0,
+      "fromWord": 945,
+      "visual": {
+        "src": "15-juicio.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1044
+    },
+    {
+      "id": "sentencia",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1045,
+      "visual": {
+        "src": "16-sentencia.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 1095
+    },
+    {
+      "id": "graciela",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1096,
+      "visual": {
+        "src": "17-abuela.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1134
+    },
+    {
+      "id": "casa",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1135,
+      "visual": {
+        "src": "18-cuarto.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1186
+    },
+    {
+      "id": "cierre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1187,
+      "visual": {
+        "src": "19-taller-final.jpg",
+        "motion": "pull"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 1248
+    }
+  ]
+}

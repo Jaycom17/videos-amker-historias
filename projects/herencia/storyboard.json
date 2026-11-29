@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "id": "herencia",
+  "title": "La caja de mi madre",
+  "genre": "family-drama",
+  "narrator": "female",
+  "audio": {
+    "provider": "edge",
+    "voice": "es-MX-DaliaNeural",
+    "rate": "+22%",
+    "pitch": "+0Hz",
+    "music": true,
+    "musicVolume": 0.42,
+    "sfx": true,
+    "tailSeconds": 1.4
+  },
+  "style": {
+    "look": "warm-editorial",
+    "accent": "#E8A45C",
+    "accentAlt": "#C05B3F",
+    "text": "#FFF7EA",
+    "outline": "#2A1A12",
+    "paper": "#F4E8D6",
+    "ink": "#2E211B",
+    "grain": 0.08,
+    "vignette": 0.5,
+    "kicker": "HISTORIA DE FAMILIA"
+  },
+  "cta": "¿Qué habrías hecho tú?",
+  "hashtags": [
+    "#storytime",
+    "#historiafamiliar",
+    "#herencia",
+    "#ficcion",
+    "#drama"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "cover": {
+    "image": "cover.jpg",
+    "title": "La caja",
+    "subtitle": "de mi madre"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "to": 0,
+      "fromWord": 0,
+      "visual": {
+        "src": "01-caja.jpg",
+        "motion": "push"
+      },
+      "transition": "fade",
+      "sfx": "whoosh",
+      "toWord": 31
+    },
+    {
+      "id": "madre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 32,
+      "visual": {
+        "src": "02-casa.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 43
+    },
+    {
+      "id": "cuidado",
+      "from": 0,
+      "to": 0,
+      "fromWord": 44,
+      "visual": {
+        "src": "03-cuidado.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 102
+    },
+    {
+      "id": "testamento",
+      "from": 0,
+      "to": 0,
+      "fromWord": 103,
+      "visual": {
+        "src": "04-testamento.jpg",
+        "motion": "push"
+      },
+      "transition": "fade",
+      "sfx": "whoosh",
+      "toWord": 155
+    },
+    {
+      "id": "caja",
+      "from": 0,
+      "to": 0,
+      "fromWord": 156,
+      "visual": {
+        "src": "10-abrir.jpg",
+        "motion": "pan-left",
+        "position": "45% center"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 163
+    },
+    {
+      "id": "cartas",
+      "from": 0,
+      "to": 0,
+      "fromWord": 164,
+      "visual": {
+        "src": "06-cartas.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 241
+    },
+    {
+      "id": "escritura",
+      "from": 0,
+      "to": 0,
+      "fromWord": 242,
+      "visual": {
+        "src": "07-escritura.jpg",
+        "motion": "push"
+      },
+      "transition": "fade",
+      "sfx": "boom",
+      "toWord": 275
+    },
+    {
+      "id": "abogado",
+      "from": 0,
+      "to": 0,
+      "fromWord": 276,
+      "visual": {
+        "src": "04-testamento.jpg",
+        "motion": "pan-right",
+        "position": "62% center"
+      },
+      "transition": "fade",
+      "sfx": "whoosh",
+      "toWord": 339
+    },
+    {
+      "id": "hermana",
+      "from": 0,
+      "to": 0,
+      "fromWord": 340,
+      "visual": {
+        "src": "08-hermana.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 448
+    },
+    {
+      "id": "silencio",
+      "from": 0,
+      "to": 0,
+      "fromWord": 449,
+      "visual": {
+        "src": "08-hermana.jpg",
+        "motion": "pan-right",
+        "position": "38% center"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 459
+    },
+    {
+      "id": "casa-final",
+      "from": 0,
+      "to": 0,
+      "fromWord": 460,
+      "visual": {
+        "src": "09-casa-final.jpg",
+        "motion": "pull"
+      },
+      "transition": "fade",
+      "sfx": "boom",
+      "toWord": 481
+    },
+    {
+      "id": "cierre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 482,
+      "visual": {
+        "src": "06-cartas.jpg",
+        "motion": "push",
+        "position": "38% center"
+      },
+      "transition": "fade",
+      "sfx": "none",
+      "toWord": 521
+    }
+  ]
+}

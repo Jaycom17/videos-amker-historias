@@ -1,0 +1,29 @@
+{
+  "id": "casa",
+  "title": "Mi hermano vendió la casa de mi madre",
+  "description": "Volví después de seis años y la casa de mi madre tenía las cerraduras cambiadas. Mi hermano la había vendido. Pero la firma del poder notarial era imposible: mi madre ya no recordaba su nombre. Historia de ficción. Contenido generado con IA.",
+  "hashtags": [
+    "#historia",
+    "#storytime",
+    "#familia",
+    "#herencia",
+    "#hermano",
+    "#justicia",
+    "#drama",
+    "#ficcion"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "durationSec": 450,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "voice": "es-MX-DaliaNeural",
+  "provider": "edge",
+  "files": {
+    "video": "casa.mp4",
+    "cover": "cover-9x16.png",
+    "poster": "poster.png",
+    "srt": "casa.srt",
+    "vtt": "casa.vtt"
+  },
+  "generatedAt": "2026-11-28T00:33:26.430Z"
+}

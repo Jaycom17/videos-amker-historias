@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "id": "casa",
+  "title": "Mi hermano vendió la casa de mi madre",
+  "genre": "family-drama",
+  "narrator": "female",
+  "audio": {
+    "provider": "edge",
+    "voice": "es-MX-DaliaNeural",
+    "rate": "+22%",
+    "pitch": "+0Hz",
+    "music": true,
+    "musicVolume": 0.42,
+    "sfx": true,
+    "tailSeconds": 1.4
+  },
+  "style": {
+    "look": "warm-editorial",
+    "accent": "#E8A45C",
+    "accentAlt": "#C05B3F",
+    "text": "#FFF7EA",
+    "outline": "#2A1A12",
+    "paper": "#F4E8D6",
+    "ink": "#2E211B",
+    "grain": 0.08,
+    "vignette": 0.5,
+    "kicker": "HISTORIA DE FAMILIA"
+  },
+  "cta": "¿Qué habrías hecho tú?",
+  "hashtags": [
+    "#storytime",
+    "#historiafamiliar",
+    "#herencia",
+    "#hermano",
+    "#justicia",
+    "#ficcion",
+    "#drama"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "cover": {
+    "image": "cover.jpg",
+    "title": "La casa",
+    "subtitle": "de mi madre"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "to": 0,
+      "fromWord": 0,
+      "visual": {
+        "src": "01-casa.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "whoosh",
+      "toWord": 191
+    },
+    {
+      "id": "regreso",
+      "from": 0,
+      "to": 0,
+      "fromWord": 192,
+      "visual": {
+        "src": "02-llaves.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 207
+    },
+    {
+      "id": "inquilina",
+      "from": 0,
+      "to": 0,
+      "fromWord": 208,
+      "visual": {
+        "src": "03-puerta.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 268
+    },
+    {
+      "id": "llamada",
+      "from": 0,
+      "to": 0,
+      "fromWord": 269,
+      "visual": {
+        "src": "04-telefono.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 327
+    },
+    {
+      "id": "madre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 328,
+      "visual": {
+        "src": "05-madre.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 502
+    },
+    {
+      "id": "poder",
+      "from": 0,
+      "to": 0,
+      "fromWord": 503,
+      "visual": {
+        "src": "06-poder.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 591
+    },
+    {
+      "id": "presion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 592,
+      "visual": {
+        "src": "11-mensajes.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 737
+    },
+    {
+      "id": "banco",
+      "from": 0,
+      "to": 0,
+      "fromWord": 738,
+      "visual": {
+        "src": "07-banco.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 812
+    },
+    {
+      "id": "grabacion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 813,
+      "visual": {
+        "src": "08-grabacion.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "phone",
+      "toWord": 905
+    },
+    {
+      "id": "abogada",
+      "from": 0,
+      "to": 0,
+      "fromWord": 906,
+      "visual": {
+        "src": "09-abogada.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 946
+    },
+    {
+      "id": "notario",
+      "from": 0,
+      "to": 0,
+      "fromWord": 947,
+      "visual": {
+        "src": "10-notario.jpg",
+        "motion": "pan-right",
+        "position": "center 40%"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 967
+    },
+    {
+      "id": "nulidad",
+      "from": 0,
+      "to": 0,
+      "fromWord": 968,
+      "visual": {
+        "src": "14-nulidad.jpg",
+        "motion": "push",
+        "position": "center 80%"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 995
+    },
+    {
+      "id": "martin",
+      "from": 0,
+      "to": 0,
+      "fromWord": 996,
+      "visual": {
+        "src": "12-martin.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1064
+    },
+    {
+      "id": "regreso-casa",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1065,
+      "visual": {
+        "src": "15-casa.jpg",
+        "motion": "pull"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1111
+    },
+    {
+      "id": "memoria",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1112,
+      "visual": {
+        "src": "16-manos.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1175
+    },
+    {
+      "id": "cuidado",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1176,
+      "visual": {
+        "src": "17-cocina.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1224
+    },
+    {
+      "id": "cierre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1225,
+      "visual": {
+        "src": "18-atardecer.jpg",
+        "motion": "pull"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 1262
+    }
+  ]
+}

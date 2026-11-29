@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "id": "anillo",
+  "title": "El anillo de mi suegra",
+  "genre": "family-drama",
+  "narrator": "female",
+  "audio": {
+    "provider": "edge",
+    "voice": "es-MX-DaliaNeural",
+    "rate": "+22%",
+    "pitch": "+0Hz",
+    "music": true,
+    "musicVolume": 0.42,
+    "sfx": true,
+    "tailSeconds": 1.4
+  },
+  "style": {
+    "look": "warm-editorial",
+    "accent": "#E8A45C",
+    "accentAlt": "#C05B3F",
+    "text": "#FFF7EA",
+    "outline": "#2A1A12",
+    "paper": "#F4E8D6",
+    "ink": "#2E211B",
+    "grain": 0.08,
+    "vignette": 0.5,
+    "kicker": "HISTORIA DE FAMILIA"
+  },
+  "cta": "¿Qué habrías hecho tú?",
+  "hashtags": [
+    "#storytime",
+    "#historiafamiliar",
+    "#suegra",
+    "#justicia",
+    "#ficcion",
+    "#drama"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "cover": {
+    "image": "cover.jpg",
+    "title": "El anillo",
+    "subtitle": "de mi suegra"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "to": 0,
+      "fromWord": 0,
+      "visual": {
+        "src": "01-anillo.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "whoosh",
+      "toWord": 35
+    },
+    {
+      "id": "contexto",
+      "from": 0,
+      "to": 0,
+      "fromWord": 36,
+      "visual": {
+        "src": "02-cena.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 99
+    },
+    {
+      "id": "anillo",
+      "from": 0,
+      "to": 0,
+      "fromWord": 100,
+      "visual": {
+        "src": "03-anillo-detalle.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 225
+    },
+    {
+      "id": "falta",
+      "from": 0,
+      "to": 0,
+      "fromWord": 226,
+      "visual": {
+        "src": "04-caja.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 267
+    },
+    {
+      "id": "bolso",
+      "from": 0,
+      "to": 0,
+      "fromWord": 268,
+      "visual": {
+        "src": "05-bolso.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 347
+    },
+    {
+      "id": "hallazgo",
+      "from": 0,
+      "to": 0,
+      "fromWord": 348,
+      "visual": {
+        "src": "06-hallazgo.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 355
+    },
+    {
+      "id": "culpable",
+      "from": 0,
+      "to": 0,
+      "fromWord": 356,
+      "visual": {
+        "src": "07-suegra.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 432
+    },
+    {
+      "id": "salida",
+      "from": 0,
+      "to": 0,
+      "fromWord": 433,
+      "visual": {
+        "src": "08-auto.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 486
+    },
+    {
+      "id": "presion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 487,
+      "visual": {
+        "src": "09-telefono.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 536
+    },
+    {
+      "id": "rumores",
+      "from": 0,
+      "to": 0,
+      "fromWord": 537,
+      "visual": {
+        "src": "10-mensajes.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 600
+    },
+    {
+      "id": "abogada",
+      "from": 0,
+      "to": 0,
+      "fromWord": 601,
+      "visual": {
+        "src": "11-abogada.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 682
+    },
+    {
+      "id": "policia",
+      "from": 0,
+      "to": 0,
+      "fromWord": 683,
+      "visual": {
+        "src": "12-policia.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 765
+    },
+    {
+      "id": "comisaria",
+      "from": 0,
+      "to": 0,
+      "fromWord": 766,
+      "visual": {
+        "src": "13-comisaria.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "whoosh",
+      "toWord": 821
+    },
+    {
+      "id": "valeria",
+      "from": 0,
+      "to": 0,
+      "fromWord": 822,
+      "visual": {
+        "src": "14-valeria.jpg",
+        "motion": "pan-left"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 943
+    },
+    {
+      "id": "grabacion",
+      "from": 0,
+      "to": 0,
+      "fromWord": 944,
+      "visual": {
+        "src": "15-grabacion.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "phone",
+      "toWord": 1018
+    },
+    {
+      "id": "abuela",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1019,
+      "visual": {
+        "src": "16-abuela.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 1042
+    },
+    {
+      "id": "testamento",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1043,
+      "visual": {
+        "src": "17-testamento.jpg",
+        "motion": "pan-right"
+      },
+      "transition": "cut",
+      "sfx": "boom",
+      "toWord": 1118
+    },
+    {
+      "id": "divorcio",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1119,
+      "visual": {
+        "src": "18-divorcio.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1181
+    },
+    {
+      "id": "cierre",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1182,
+      "visual": {
+        "src": "19-anillo-caja.jpg",
+        "motion": "pull"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1273
+    },
+    {
+      "id": "final",
+      "from": 0,
+      "to": 0,
+      "fromWord": 1274,
+      "visual": {
+        "src": "20-cocina.jpg",
+        "motion": "push"
+      },
+      "transition": "cut",
+      "sfx": "none",
+      "toWord": 1299
+    }
+  ]
+}

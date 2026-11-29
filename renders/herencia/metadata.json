@@ -1,0 +1,27 @@
+{
+  "id": "herencia",
+  "title": "La caja de mi madre",
+  "description": "Mi madre le dejó la casa a mi hermana y a mí me dejó una caja de cartas viejas. Cuando abrí la primera, entendí que mi hermana no era dueña de nada. Historia de ficción. Contenido generado con IA.",
+  "hashtags": [
+    "#historia",
+    "#storytime",
+    "#familia",
+    "#herencia",
+    "#drama",
+    "#ficcion"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "durationSec": 167.4,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "voice": "es-MX-DaliaNeural",
+  "provider": "edge",
+  "files": {
+    "video": "herencia.mp4",
+    "cover": "cover-9x16.png",
+    "poster": "poster.png",
+    "srt": "herencia.srt",
+    "vtt": "herencia.vtt"
+  },
+  "generatedAt": "2026-11-27T02:52:19.009Z"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "video-funny",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.32.1",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "schema:build": "pnpm --filter @vf/schema build",
+    "postinstall": "pnpm schema:build",
+    "sync": "node scripts/sync-project.mjs",
+    "dev": "pnpm --filter @vf/studio studio",
+    "voice": "node scripts/tts.mjs",
+    "analyze": "node scripts/analyze-audio.mjs",
+    "render": "node scripts/render-project.mjs",
+    "still": "node scripts/preview-still.mjs",
+    "check": "pnpm schema:build && pnpm -r typecheck",
+    "check:story": "node scripts/check-story.mjs",
+    "cover": "node scripts/render-cover.mjs",
+    "export": "node scripts/export-package.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

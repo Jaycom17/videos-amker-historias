@@ -1,0 +1,109 @@
+[
+  {
+    "id": "hook",
+    "marker": "Volví después de seis años",
+    "visual": {"src": "01-casa.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "whoosh"
+  },
+  {
+    "id": "regreso",
+    "marker": "La llave no entró",
+    "visual": {"src": "02-llaves.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "inquilina",
+    "marker": "abrió una mujer que no conocía",
+    "visual": {"src": "03-puerta.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "llamada",
+    "marker": "Llamé a Martín desde la vereda",
+    "visual": {"src": "04-telefono.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "madre",
+    "marker": "Mi madre estaba en una habitación",
+    "visual": {"src": "05-madre.jpg", "motion": "pan-right"},
+    "transition": "cut"
+  },
+  {
+    "id": "poder",
+    "marker": "Al día siguiente fui al notario",
+    "visual": {"src": "06-poder.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "presion",
+    "marker": "Martín me llamó esa noche",
+    "visual": {"src": "11-mensajes.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "banco",
+    "marker": "Esa noche revisé las cuentas",
+    "visual": {"src": "07-banco.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "grabacion",
+    "marker": "Lucía me llamó al día siguiente",
+    "visual": {"src": "08-grabacion.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "phone"
+  },
+  {
+    "id": "abogada",
+    "marker": "Fui a ver a una abogada",
+    "visual": {"src": "09-abogada.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "notario",
+    "marker": "El notario Gómez declaró",
+    "visual": {"src": "10-notario.jpg", "motion": "pan-right", "position": "center 40%"},
+    "transition": "cut"
+  },
+  {
+    "id": "nulidad",
+    "marker": "La secretaria declaró",
+    "visual": {"src": "14-nulidad.jpg", "motion": "push", "position": "center 80%"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "martin",
+    "marker": "Martín me esperó en la puerta",
+    "visual": {"src": "12-martin.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "regreso-casa",
+    "marker": "La casa volvió a manos de mi madre",
+    "visual": {"src": "15-casa.jpg", "motion": "pull"},
+    "transition": "cut"
+  },
+  {
+    "id": "memoria",
+    "marker": "No sabía mi nombre",
+    "visual": {"src": "16-manos.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "cuidado",
+    "marker": "Hoy la cuido yo",
+    "visual": {"src": "17-cocina.jpg", "motion": "pan-right"},
+    "transition": "cut"
+  },
+  {
+    "id": "cierre",
+    "marker": "La casa no valía ciento ochenta mil dólares",
+    "visual": {"src": "18-atardecer.jpg", "motion": "pull"},
+    "transition": "cut",
+    "sfx": "boom"
+  }
+]

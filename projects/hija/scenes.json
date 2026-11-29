@@ -1,0 +1,123 @@
+[
+  {
+    "id": "hook",
+    "marker": "Mi suegra me acusó de no ser el padre",
+    "visual": {"src": "01-funeral.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "whoosh"
+  },
+  {
+    "id": "contexto",
+    "marker": "Me llamo Andrés",
+    "visual": {"src": "02-taller.jpg", "motion": "pan-right"},
+    "transition": "cut"
+  },
+  {
+    "id": "enfermedad",
+    "marker": "Carla y yo llevábamos diez años casados",
+    "visual": {"src": "03-carla.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "funeral",
+    "marker": "Carla murió un jueves de marzo",
+    "visual": {"src": "04-cementerio.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "acusacion",
+    "marker": "Luna no es tu hija",
+    "visual": {"src": "05-adn.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "perdida",
+    "marker": "Esa misma tarde, la abogada de Graciela",
+    "visual": {"src": "06-documentos.jpg", "motion": "pan-right"},
+    "transition": "cut"
+  },
+  {
+    "id": "colegio",
+    "marker": "Una tarde la esperé en la puerta del colegio",
+    "visual": {"src": "07-colegio.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "cartas",
+    "marker": "Alquilé un galpón y volví a trabajar",
+    "visual": {"src": "08-cartas.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "cinco-anos",
+    "marker": "Pasaron cinco años",
+    "visual": {"src": "09-taller-noche.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "reencuentro",
+    "marker": "Una tarde de octubre",
+    "visual": {"src": "10-luna.jpg", "motion": "pull"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "carta",
+    "marker": "La primera carta era de Carla",
+    "visual": {"src": "11-carta.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "verdad",
+    "marker": "Debajo había una hoja del laboratorio",
+    "visual": {"src": "12-adn-real.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "abogada",
+    "marker": "Llamé a Vera",
+    "visual": {"src": "13-abogada.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "grabacion",
+    "marker": "Escuchó la grabación",
+    "visual": {"src": "14-grabacion.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "phone"
+  },
+  {
+    "id": "juicio",
+    "marker": "Vera presentó una demanda",
+    "visual": {"src": "15-juicio.jpg", "motion": "pan-right"},
+    "transition": "cut"
+  },
+  {
+    "id": "sentencia",
+    "marker": "La prueba salió",
+    "visual": {"src": "16-sentencia.jpg", "motion": "push"},
+    "transition": "cut",
+    "sfx": "boom"
+  },
+  {
+    "id": "graciela",
+    "marker": "Graciela quiso verla",
+    "visual": {"src": "17-abuela.jpg", "motion": "pan-left"},
+    "transition": "cut"
+  },
+  {
+    "id": "casa",
+    "marker": "El primer día que Luna durmió en casa",
+    "visual": {"src": "18-cuarto.jpg", "motion": "push"},
+    "transition": "cut"
+  },
+  {
+    "id": "cierre",
+    "marker": "Hoy Luna tiene quince",
+    "visual": {"src": "19-taller-final.jpg", "motion": "pull"},
+    "transition": "cut",
+    "sfx": "boom"
+  }
+]

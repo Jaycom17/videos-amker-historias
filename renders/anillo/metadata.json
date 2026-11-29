@@ -1,0 +1,28 @@
+{
+  "id": "anillo",
+  "title": "El anillo de mi suegra",
+  "description": "Mi suegra me acusó de robarle el anillo de su madre delante de toda la familia. Tres días después, la policía encontró el anillo en el abrigo de mi cuñada. Pero nadie esperaba quién lo había puesto ahí. Historia de ficción. Contenido generado con IA.",
+  "hashtags": [
+    "#historia",
+    "#storytime",
+    "#familia",
+    "#suegra",
+    "#justicia",
+    "#drama",
+    "#ficcion"
+  ],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "durationSec": 445.3,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "voice": "es-MX-DaliaNeural",
+  "provider": "edge",
+  "files": {
+    "video": "anillo.mp4",
+    "cover": "cover-9x16.png",
+    "poster": "poster.png",
+    "srt": "anillo.srt",
+    "vtt": "anillo.vtt"
+  },
+  "generatedAt": "2026-11-27T03:37:57.811Z"
+}

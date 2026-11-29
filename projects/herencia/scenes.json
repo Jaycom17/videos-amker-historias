@@ -1,0 +1,119 @@
+[
+  {
+    "id": "hook",
+    "marker": "Mi madre le dejó la casa",
+    "visual": {
+      "src": "01-caja.jpg",
+      "motion": "push"
+    },
+    "transition": "fade",
+    "sfx": "whoosh"
+  },
+  {
+    "id": "madre",
+    "marker": "Mamá murió un martes de noviembre",
+    "visual": {
+      "src": "02-casa.jpg",
+      "motion": "pan-left"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "cuidado",
+    "marker": "Yo fui la que estuvo con ella",
+    "visual": {
+      "src": "03-cuidado.jpg",
+      "motion": "pan-right"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "testamento",
+    "marker": "Tres días después del entierro",
+    "visual": {
+      "src": "04-testamento.jpg",
+      "motion": "push"
+    },
+    "transition": "fade",
+    "sfx": "whoosh"
+  },
+  {
+    "id": "caja",
+    "marker": "Esa noche, en mi departamento",
+    "visual": {
+      "src": "10-abrir.jpg",
+      "motion": "pan-left",
+      "position": "45% center"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "cartas",
+    "marker": "Adentro había doce cartas",
+    "visual": {
+      "src": "06-cartas.jpg",
+      "motion": "pan-right"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "escritura",
+    "marker": "La carta estaba firmada por mi abuela",
+    "visual": {
+      "src": "07-escritura.jpg",
+      "motion": "push"
+    },
+    "transition": "fade",
+    "sfx": "boom"
+  },
+  {
+    "id": "abogado",
+    "marker": "Al día siguiente fui a la oficina",
+    "visual": {
+      "src": "04-testamento.jpg",
+      "motion": "pan-right",
+      "position": "62% center"
+    },
+    "transition": "fade",
+    "sfx": "whoosh"
+  },
+  {
+    "id": "hermana",
+    "marker": "Mi hermana se puso de pie",
+    "visual": {
+      "src": "08-hermana.jpg",
+      "motion": "pan-left"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "silencio",
+    "marker": "Mi hermana se quedó callada",
+    "visual": {
+      "src": "08-hermana.jpg",
+      "motion": "pan-right",
+      "position": "38% center"
+    },
+    "transition": "fade"
+  },
+  {
+    "id": "casa-final",
+    "marker": "Esa noche dormí en la casa de mamá",
+    "visual": {
+      "src": "09-casa-final.jpg",
+      "motion": "pull"
+    },
+    "transition": "fade",
+    "sfx": "boom"
+  },
+  {
+    "id": "cierre",
+    "marker": "Al día siguiente puse las cartas en un marco",
+    "visual": {
+      "src": "06-cartas.jpg",
+      "motion": "push",
+      "position": "38% center"
+    },
+    "transition": "fade"
+  }
+]

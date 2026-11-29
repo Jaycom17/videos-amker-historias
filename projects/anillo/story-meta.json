@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "anillo",
+  "title": "El anillo de mi suegra",
+  "genre": "family-drama",
+  "narrator": "female",
+  "audio": {
+    "provider": "edge",
+    "voice": "es-MX-DaliaNeural",
+    "rate": "+22%",
+    "pitch": "+0Hz",
+    "music": true,
+    "musicVolume": 0.42,
+    "sfx": true,
+    "tailSeconds": 1.4
+  },
+  "style": {
+    "look": "warm-editorial",
+    "accent": "#E8A45C",
+    "accentAlt": "#C05B3F",
+    "text": "#FFF7EA",
+    "outline": "#2A1A12",
+    "paper": "#F4E8D6",
+    "ink": "#2E211B",
+    "grain": 0.08,
+    "vignette": 0.5,
+    "kicker": "HISTORIA DE FAMILIA"
+  },
+  "cta": "¿Qué habrías hecho tú?",
+  "hashtags": ["#storytime", "#historiafamiliar", "#suegra", "#justicia", "#ficcion", "#drama"],
+  "disclosure": "Historia de ficción. Contenido generado con IA.",
+  "cover": {
+    "image": "cover.jpg",
+    "title": "El anillo",
+    "subtitle": "de mi suegra"
+  }
+}

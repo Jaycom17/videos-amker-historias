@@ -1,0 +1,47 @@
+# Dependencias y builds
+node_modules/
+.pnpm-store/
+dist/
+**/dist/
+**/out/
+*.tsbuildinfo
+pnpm-debug.log*
+npm-debug.log*
+yarn-error.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+config/publishing.json
+config/publishing.local.json
+
+# Copias generadas por sync (la fuente de verdad está en projects/)
+apps/studio/public/storyboard/active.json
+apps/studio/public/assets/*/
+apps/studio/public/audio/*/
+
+# Cache de TTS y versiones locales
+projects/*/audio/cache/
+projects/*/versions/
+
+# Renders pesados: se regeneran con `pnpm render`
+renders/**/*.mp4
+renders/**/preview.mp4
+renders/**/check-*.jpg
+renders/**/check-*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editores
+.idea/
+.vscode/

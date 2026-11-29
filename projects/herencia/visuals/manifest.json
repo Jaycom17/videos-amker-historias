@@ -1,0 +1,79 @@
+[
+  {
+    "file": "01-caja.jpg",
+    "source": "https://www.pexels.com/photo/30521987/",
+    "photoId": "30521987",
+    "alt": "A vintage rustic wooden box in an old workshop.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "10-abrir.jpg",
+    "source": "https://www.pexels.com/photo/6917050/",
+    "photoId": "6917050",
+    "alt": "Person opening a red tin box filled with vintage letters and postcards.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "02-casa.jpg",
+    "source": "https://www.pexels.com/photo/17587644/",
+    "photoId": "17587644",
+    "alt": "Vintage weather-beaten house exterior with ornate balcony and shuttered windows.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "03-cuidado.jpg",
+    "source": "https://www.pexels.com/photo/10948905/",
+    "photoId": "10948905",
+    "alt": "Elderly hands holding a vintage family photo.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "04-testamento.jpg",
+    "source": "https://www.pexels.com/photo/8111815/",
+    "photoId": "8111815",
+    "alt": "Justice figurine on a desk with a blurred female lawyer in the office.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "05-auto.jpg",
+    "source": "https://www.pexels.com/photo/1600909/",
+    "photoId": "1600909",
+    "alt": "View from a car interior with raindrops on the windshield and blurred lights at night.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "06-cartas.jpg",
+    "source": "https://www.pexels.com/photo/37947885/",
+    "photoId": "37947885",
+    "alt": "Assorted vintage handwritten letters on aged paper.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "07-escritura.jpg",
+    "source": "https://www.pexels.com/photo/36824936/",
+    "photoId": "36824936",
+    "alt": "Elegant letter with a red wax seal on a wooden desk.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "08-hermana.jpg",
+    "source": "https://www.pexels.com/photo/25492966/",
+    "photoId": "25492966",
+    "alt": "Silhouette of a woman walking down a monochrome corridor.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "09-casa-final.jpg",
+    "source": "https://www.pexels.com/photo/16099197/",
+    "photoId": "16099197",
+    "alt": "Back view of a woman with long hair silhouetted against a sunlit window.",
+    "license": "Pexels License (free commercial use)"
+  },
+  {
+    "file": "cover.jpg",
+    "source": "https://www.pexels.com/photo/16076657/",
+    "photoId": "16076657",
+    "alt": "Vintage key resting on handwritten antique letters.",
+    "license": "Pexels License (free commercial use)"
+  }
+]

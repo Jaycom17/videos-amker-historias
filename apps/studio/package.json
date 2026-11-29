@@ -1,0 +1,26 @@
+{
+  "name": "@vf/studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio --gl=angle",
+    "render": "remotion render StoryVideo out/video.mp4 --gl=angle --concurrency=2",
+    "still": "remotion still StoryVideo out/still.png --gl=angle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/fonts": "4.0.544",
+    "@vf/schema": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.544",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.544",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "5.9.3"
+  }
+}

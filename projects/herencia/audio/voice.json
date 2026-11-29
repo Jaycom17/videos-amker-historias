@@ -1,0 +1,2620 @@
+{
+  "text": "Mi madre le dejó la casa a mi hermana y a mí me dejó una caja de cartas viejas. Cuando abrí la primera, entendí que mi hermana no era dueña de nada.\n\nMamá murió un martes de noviembre, después de ocho años de Alzheimer. Yo fui la que estuvo con ella todo ese tiempo. La que le daba de comer, la que la bañaba, la que se despertaba a las tres de la mañana porque no sabía dónde estaba. Mi hermana vivía en Miami. Vino tres veces en ocho años. La última fue para que mamá firmara un poder para vender la casa.\n\nTres días después del entierro, el abogado leyó el testamento. A mi hermana le dejó la casa. A mí, una caja de madera con un lazo azul descolorido. Mi hermana sonrió, tomó las llaves y dijo: «Alguien tenía que quedarse con lo importante». Yo no dije nada. Tomé la caja y me fui.\n\nEsa noche, en mi departamento, abrí la caja. Adentro había doce cartas escritas a mano por mi abuela. Fechadas entre 1998 y 2004. No entendía por qué mamá me las dejaba a mí. Hasta que abrí la primera.\n\n«Querida hija: si estás leyendo esto, es porque no me quedó otro remedio. La casa no es tuya. Nunca lo fue. Te la presté para que criaras a tus hijas, pero la escritura está a nombre de la niña. La que se quedó conmigo cuando todos se fueron».\n\nLa carta estaba firmada por mi abuela y notariada. La casa era mía. Mamá solo tenía el usufructo. No podía venderla ni transferirla. El testamento que acababa de leer el abogado no valía nada.\n\nAl día siguiente fui a la oficina con la caja. Mi hermana ya estaba ahí, con un comprador y una sonrisa de dueña. El abogado leyó la escritura de mi abuela. Revisó el sello, llamó al notario, verificó el folio. Después miró a mi hermana y dijo: «La casa no forma parte de la herencia de su madre. Pertenece a su hermana desde 2004».\n\nMi hermana se puso de pie. «Eso es imposible. Mamá me la dejó a mí». «Su madre no podía dejar lo que no era suyo», respondió él. El comprador se fue. Mi hermana me gritó de todo: que yo siempre fui la favorita, que me había quedado con mamá para quedarme con la casa. Yo la dejé hablar. Cuando terminó, abrí la caja y le mostré la última carta. Era para ella.\n\n«Hija: sé que vas a volver cuando ya no esté. No te culpo. Pero no confundas el cariño con una escritura. Si algún día quieres entrar a esta casa, tendrás que pedir permiso. Y aprender a quedarte».\n\nMi hermana se quedó callada. Tomó sus cosas y se fue. Esa noche dormí en la casa de mamá por primera vez en ocho años sin tener que levantarme a revisar si respiraba. Al día siguiente puse las cartas en un marco. No las guardé por el dinero. Las guardé porque mi abuela, desde 1998, sabía quién iba a quedarse. Y no era la que tenía los papeles. Era la que se quedaba.",
+  "provider": "edge",
+  "voice": "es-MX-DaliaNeural",
+  "rate": "+22%",
+  "pitch": "+0Hz",
+  "durationMs": 165984,
+  "words": [
+    {
+      "text": "Mi",
+      "startMs": 91,
+      "endMs": 193.5
+    },
+    {
+      "text": "madre",
+      "startMs": 203.7,
+      "endMs": 480.3
+    },
+    {
+      "text": "le",
+      "startMs": 490.6,
+      "endMs": 582.8
+    },
+    {
+      "text": "dejó",
+      "startMs": 593,
+      "endMs": 798
+    },
+    {
+      "text": "la",
+      "startMs": 808.2,
+      "endMs": 900.4
+    },
+    {
+      "text": "casa",
+      "startMs": 910.7,
+      "endMs": 1136.1
+    },
+    {
+      "text": "a",
+      "startMs": 1146.3,
+      "endMs": 1166.8
+    },
+    {
+      "text": "mi",
+      "startMs": 1177,
+      "endMs": 1259
+    },
+    {
+      "text": "hermana",
+      "startMs": 1269.2,
+      "endMs": 1627.9
+    },
+    {
+      "text": "y",
+      "startMs": 1638.1,
+      "endMs": 1720.1
+    },
+    {
+      "text": "a",
+      "startMs": 1730.3,
+      "endMs": 1771.3
+    },
+    {
+      "text": "mí",
+      "startMs": 1781.5,
+      "endMs": 1925
+    },
+    {
+      "text": "me",
+      "startMs": 1935.2,
+      "endMs": 2027.5
+    },
+    {
+      "text": "dejó",
+      "startMs": 2037.7,
+      "endMs": 2252.9
+    },
+    {
+      "text": "una",
+      "startMs": 2263.1,
+      "endMs": 2437.3
+    },
+    {
+      "text": "caja",
+      "startMs": 2447.5,
+      "endMs": 2693.5
+    },
+    {
+      "text": "de",
+      "startMs": 2703.7,
+      "endMs": 2795.9
+    },
+    {
+      "text": "cartas",
+      "startMs": 2806.2,
+      "endMs": 3154.5
+    },
+    {
+      "text": "viejas.",
+      "startMs": 3164.8,
+      "endMs": 3636
+    },
+    {
+      "text": "Cuando",
+      "startMs": 4344.2,
+      "endMs": 4518.4
+    },
+    {
+      "text": "abrí",
+      "startMs": 4528.7,
+      "endMs": 4661.9
+    },
+    {
+      "text": "la",
+      "startMs": 4672.1,
+      "endMs": 4764.3
+    },
+    {
+      "text": "primera,",
+      "startMs": 4774.6,
+      "endMs": 5092.2
+    },
+    {
+      "text": "entendí",
+      "startMs": 5379.1,
+      "endMs": 5737.7
+    },
+    {
+      "text": "que",
+      "startMs": 5748,
+      "endMs": 5840.2
+    },
+    {
+      "text": "mi",
+      "startMs": 5850.4,
+      "endMs": 5932.4
+    },
+    {
+      "text": "hermana",
+      "startMs": 5942.6,
+      "endMs": 6301.2
+    },
+    {
+      "text": "no",
+      "startMs": 6311.5,
+      "endMs": 6516.4
+    },
+    {
+      "text": "era",
+      "startMs": 6526.6,
+      "endMs": 6680.3
+    },
+    {
+      "text": "dueña",
+      "startMs": 6690.6,
+      "endMs": 7008.2
+    },
+    {
+      "text": "de",
+      "startMs": 7018.5,
+      "endMs": 7100.4
+    },
+    {
+      "text": "nada.",
+      "startMs": 7110.7,
+      "endMs": 7407.8
+    },
+    {
+      "text": "Mamá",
+      "startMs": 8125,
+      "endMs": 8360.7
+    },
+    {
+      "text": "murió",
+      "startMs": 8370.9,
+      "endMs": 8647.5
+    },
+    {
+      "text": "un",
+      "startMs": 8657.8,
+      "endMs": 8791
+    },
+    {
+      "text": "martes",
+      "startMs": 8801.2,
+      "endMs": 9129.1
+    },
+    {
+      "text": "de",
+      "startMs": 9139.3,
+      "endMs": 9200.8
+    },
+    {
+      "text": "noviembre,",
+      "startMs": 9211.1,
+      "endMs": 9559.5
+    },
+    {
+      "text": "después",
+      "startMs": 9815.6,
+      "endMs": 10143.5
+    },
+    {
+      "text": "de",
+      "startMs": 10153.7,
+      "endMs": 10235.7
+    },
+    {
+      "text": "ocho",
+      "startMs": 10245.9,
+      "endMs": 10543
+    },
+    {
+      "text": "años",
+      "startMs": 10553.3,
+      "endMs": 10799.2
+    },
+    {
+      "text": "de",
+      "startMs": 10809.4,
+      "endMs": 10860.7
+    },
+    {
+      "text": "Alzheimer.",
+      "startMs": 10870.9,
+      "endMs": 11332
+    },
+    {
+      "text": "Yo",
+      "startMs": 12038.9,
+      "endMs": 12213.1
+    },
+    {
+      "text": "fui",
+      "startMs": 12223.4,
+      "endMs": 12346.3
+    },
+    {
+      "text": "la",
+      "startMs": 12356.5,
+      "endMs": 12448.7
+    },
+    {
+      "text": "que",
+      "startMs": 12459,
+      "endMs": 12530.7
+    },
+    {
+      "text": "estuvo",
+      "startMs": 12541,
+      "endMs": 12827.9
+    },
+    {
+      "text": "con",
+      "startMs": 12838.1,
+      "endMs": 12981.6
+    },
+    {
+      "text": "ella",
+      "startMs": 12991.8,
+      "endMs": 13207
+    },
+    {
+      "text": "todo",
+      "startMs": 13217.2,
+      "endMs": 13493.8
+    },
+    {
+      "text": "ese",
+      "startMs": 13504.1,
+      "endMs": 13698.7
+    },
+    {
+      "text": "tiempo.",
+      "startMs": 13709,
+      "endMs": 14057.4
+    },
+    {
+      "text": "La",
+      "startMs": 14774.6,
+      "endMs": 14887.3
+    },
+    {
+      "text": "que",
+      "startMs": 14897.5,
+      "endMs": 14989.7
+    },
+    {
+      "text": "le",
+      "startMs": 15000,
+      "endMs": 15092.2
+    },
+    {
+      "text": "daba",
+      "startMs": 15102.5,
+      "endMs": 15276.6
+    },
+    {
+      "text": "de",
+      "startMs": 15286.9,
+      "endMs": 15379.1
+    },
+    {
+      "text": "comer,",
+      "startMs": 15389.3,
+      "endMs": 15635.2
+    },
+    {
+      "text": "la",
+      "startMs": 15911.9,
+      "endMs": 15993.8
+    },
+    {
+      "text": "que",
+      "startMs": 16004.1,
+      "endMs": 16096.3
+    },
+    {
+      "text": "la",
+      "startMs": 16106.5,
+      "endMs": 16188.5
+    },
+    {
+      "text": "bañaba,",
+      "startMs": 16198.8,
+      "endMs": 16516.4
+    },
+    {
+      "text": "la",
+      "startMs": 16793,
+      "endMs": 16864.7
+    },
+    {
+      "text": "que",
+      "startMs": 16875,
+      "endMs": 16967.2
+    },
+    {
+      "text": "se",
+      "startMs": 16977.5,
+      "endMs": 17069.7
+    },
+    {
+      "text": "despertaba",
+      "startMs": 17079.9,
+      "endMs": 17623
+    },
+    {
+      "text": "a",
+      "startMs": 17633.2,
+      "endMs": 17653.7
+    },
+    {
+      "text": "las",
+      "startMs": 17663.9,
+      "endMs": 17838.1
+    },
+    {
+      "text": "tres",
+      "startMs": 17848.4,
+      "endMs": 18012.3
+    },
+    {
+      "text": "de",
+      "startMs": 18022.5,
+      "endMs": 18073.8
+    },
+    {
+      "text": "la",
+      "startMs": 18084,
+      "endMs": 18155.7
+    },
+    {
+      "text": "mañana",
+      "startMs": 18166,
+      "endMs": 18524.6
+    },
+    {
+      "text": "porque",
+      "startMs": 18534.8,
+      "endMs": 18791
+    },
+    {
+      "text": "no",
+      "startMs": 18801.2,
+      "endMs": 18954.9
+    },
+    {
+      "text": "sabía",
+      "startMs": 18965.2,
+      "endMs": 19313.5
+    },
+    {
+      "text": "dónde",
+      "startMs": 19323.8,
+      "endMs": 19528.7
+    },
+    {
+      "text": "estaba.",
+      "startMs": 19538.9,
+      "endMs": 19918
+    },
+    {
+      "text": "Mi",
+      "startMs": 20635.2,
+      "endMs": 20748
+    },
+    {
+      "text": "hermana",
+      "startMs": 20758.2,
+      "endMs": 21065.6
+    },
+    {
+      "text": "vivía",
+      "startMs": 21075.8,
+      "endMs": 21444.7
+    },
+    {
+      "text": "en",
+      "startMs": 21454.9,
+      "endMs": 21516.4
+    },
+    {
+      "text": "Miami.",
+      "startMs": 21526.6,
+      "endMs": 21926.2
+    },
+    {
+      "text": "Vino",
+      "startMs": 22633.2,
+      "endMs": 22889.4
+    },
+    {
+      "text": "tres",
+      "startMs": 22899.6,
+      "endMs": 23135.2
+    },
+    {
+      "text": "veces",
+      "startMs": 23145.5,
+      "endMs": 23442.6
+    },
+    {
+      "text": "en",
+      "startMs": 23452.9,
+      "endMs": 23555.3
+    },
+    {
+      "text": "ocho",
+      "startMs": 23565.6,
+      "endMs": 23832
+    },
+    {
+      "text": "años.",
+      "startMs": 23842.2,
+      "endMs": 24272.5
+    },
+    {
+      "text": "La",
+      "startMs": 24989.8,
+      "endMs": 25143.5
+    },
+    {
+      "text": "última",
+      "startMs": 25153.7,
+      "endMs": 25471.3
+    },
+    {
+      "text": "fue",
+      "startMs": 25481.5,
+      "endMs": 25604.5
+    },
+    {
+      "text": "para",
+      "startMs": 25614.8,
+      "endMs": 25768.5
+    },
+    {
+      "text": "que",
+      "startMs": 25778.7,
+      "endMs": 25870.9
+    },
+    {
+      "text": "mamá",
+      "startMs": 25881.2,
+      "endMs": 26106.6
+    },
+    {
+      "text": "firmara",
+      "startMs": 26116.8,
+      "endMs": 26465.2
+    },
+    {
+      "text": "un",
+      "startMs": 26475.4,
+      "endMs": 26567.6
+    },
+    {
+      "text": "poder",
+      "startMs": 26577.9,
+      "endMs": 26844.2
+    },
+    {
+      "text": "para",
+      "startMs": 26854.5,
+      "endMs": 26977.5
+    },
+    {
+      "text": "vender",
+      "startMs": 26987.7,
+      "endMs": 27295.1
+    },
+    {
+      "text": "la",
+      "startMs": 27305.3,
+      "endMs": 27387.3
+    },
+    {
+      "text": "casa.",
+      "startMs": 27397.5,
+      "endMs": 27725.4
+    },
+    {
+      "text": "Tres",
+      "startMs": 28442.6,
+      "endMs": 28637.3
+    },
+    {
+      "text": "días",
+      "startMs": 28647.5,
+      "endMs": 28842.2
+    },
+    {
+      "text": "después",
+      "startMs": 28852.5,
+      "endMs": 29108.6
+    },
+    {
+      "text": "del",
+      "startMs": 29118.8,
+      "endMs": 29211
+    },
+    {
+      "text": "entierro,",
+      "startMs": 29221.3,
+      "endMs": 29590.1
+    },
+    {
+      "text": "el",
+      "startMs": 29856.5,
+      "endMs": 29969.2
+    },
+    {
+      "text": "abogado",
+      "startMs": 29979.5,
+      "endMs": 30358.6
+    },
+    {
+      "text": "leyó",
+      "startMs": 30368.8,
+      "endMs": 30686.5
+    },
+    {
+      "text": "el",
+      "startMs": 30696.7,
+      "endMs": 30778.7
+    },
+    {
+      "text": "testamento.",
+      "startMs": 30788.9,
+      "endMs": 31311.5
+    },
+    {
+      "text": "A",
+      "startMs": 32028.7,
+      "endMs": 32110.7
+    },
+    {
+      "text": "mi",
+      "startMs": 32120.9,
+      "endMs": 32213.1
+    },
+    {
+      "text": "hermana",
+      "startMs": 32223.4,
+      "endMs": 32571.8
+    },
+    {
+      "text": "le",
+      "startMs": 32582,
+      "endMs": 32674.2
+    },
+    {
+      "text": "dejó",
+      "startMs": 32684.4,
+      "endMs": 32920.1
+    },
+    {
+      "text": "la",
+      "startMs": 32930.3,
+      "endMs": 33022.5
+    },
+    {
+      "text": "casa.",
+      "startMs": 33032.8,
+      "endMs": 33370.9
+    },
+    {
+      "text": "A",
+      "startMs": 34088.1,
+      "endMs": 34170.1
+    },
+    {
+      "text": "mí,",
+      "startMs": 34180.3,
+      "endMs": 34334
+    },
+    {
+      "text": "una",
+      "startMs": 34610.7,
+      "endMs": 34743.9
+    },
+    {
+      "text": "caja",
+      "startMs": 34754.1,
+      "endMs": 34979.5
+    },
+    {
+      "text": "de",
+      "startMs": 34989.8,
+      "endMs": 35071.7
+    },
+    {
+      "text": "madera",
+      "startMs": 35082,
+      "endMs": 35399.6
+    },
+    {
+      "text": "con",
+      "startMs": 35409.8,
+      "endMs": 35563.5
+    },
+    {
+      "text": "un",
+      "startMs": 35573.8,
+      "endMs": 35696.7
+    },
+    {
+      "text": "lazo",
+      "startMs": 35707,
+      "endMs": 35942.6
+    },
+    {
+      "text": "azul",
+      "startMs": 35952.9,
+      "endMs": 36198.8
+    },
+    {
+      "text": "descolorido.",
+      "startMs": 36209,
+      "endMs": 36823.8
+    },
+    {
+      "text": "Mi",
+      "startMs": 37530.8,
+      "endMs": 37623
+    },
+    {
+      "text": "hermana",
+      "startMs": 37633.2,
+      "endMs": 37899.6
+    },
+    {
+      "text": "sonrió,",
+      "startMs": 37909.8,
+      "endMs": 38278.7
+    },
+    {
+      "text": "tomó",
+      "startMs": 38545.1,
+      "endMs": 38750
+    },
+    {
+      "text": "las",
+      "startMs": 38760.2,
+      "endMs": 38903.7
+    },
+    {
+      "text": "llaves",
+      "startMs": 38913.9,
+      "endMs": 39231.5
+    },
+    {
+      "text": "y",
+      "startMs": 39241.8,
+      "endMs": 39282.8
+    },
+    {
+      "text": "dijo:",
+      "startMs": 39293,
+      "endMs": 39610.7
+    },
+    {
+      "text": "Alguien",
+      "startMs": 39846.3,
+      "endMs": 40163.9
+    },
+    {
+      "text": "tenía",
+      "startMs": 40174.2,
+      "endMs": 40450.8
+    },
+    {
+      "text": "que",
+      "startMs": 40461.1,
+      "endMs": 40563.5
+    },
+    {
+      "text": "quedarse",
+      "startMs": 40573.8,
+      "endMs": 40952.8
+    },
+    {
+      "text": "con",
+      "startMs": 40963.1,
+      "endMs": 41086.1
+    },
+    {
+      "text": "lo",
+      "startMs": 41096.3,
+      "endMs": 41137.3
+    },
+    {
+      "text": "importante",
+      "startMs": 41147.5,
+      "endMs": 41690.6
+    },
+    {
+      "text": "Yo",
+      "startMs": 42407.8,
+      "endMs": 42602.5
+    },
+    {
+      "text": "no",
+      "startMs": 42612.7,
+      "endMs": 42725.4
+    },
+    {
+      "text": "dije",
+      "startMs": 42735.7,
+      "endMs": 42981.6
+    },
+    {
+      "text": "nada.",
+      "startMs": 42991.8,
+      "endMs": 43299.2
+    },
+    {
+      "text": "Tomé",
+      "startMs": 44006.2,
+      "endMs": 44221.3
+    },
+    {
+      "text": "la",
+      "startMs": 44231.5,
+      "endMs": 44334
+    },
+    {
+      "text": "caja",
+      "startMs": 44344.2,
+      "endMs": 44672.1
+    },
+    {
+      "text": "y",
+      "startMs": 44682.4,
+      "endMs": 44733.6
+    },
+    {
+      "text": "me",
+      "startMs": 44743.8,
+      "endMs": 44836
+    },
+    {
+      "text": "fui.",
+      "startMs": 44846.3,
+      "endMs": 45071.7
+    },
+    {
+      "text": "Esa",
+      "startMs": 45788.9,
+      "endMs": 46004.1
+    },
+    {
+      "text": "noche,",
+      "startMs": 46014.3,
+      "endMs": 46332
+    },
+    {
+      "text": "en",
+      "startMs": 46567.6,
+      "endMs": 46670.1
+    },
+    {
+      "text": "mi",
+      "startMs": 46680.3,
+      "endMs": 46752
+    },
+    {
+      "text": "departamento,",
+      "startMs": 46762.3,
+      "endMs": 47438.5
+    },
+    {
+      "text": "abrí",
+      "startMs": 47633.2,
+      "endMs": 47879.1
+    },
+    {
+      "text": "la",
+      "startMs": 47889.3,
+      "endMs": 47991.8
+    },
+    {
+      "text": "caja.",
+      "startMs": 48002,
+      "endMs": 48360.7
+    },
+    {
+      "text": "Adentro",
+      "startMs": 49077.9,
+      "endMs": 49416
+    },
+    {
+      "text": "había",
+      "startMs": 49426.2,
+      "endMs": 49631.1
+    },
+    {
+      "text": "doce",
+      "startMs": 49641.4,
+      "endMs": 49887.3
+    },
+    {
+      "text": "cartas",
+      "startMs": 49897.5,
+      "endMs": 50225.4
+    },
+    {
+      "text": "escritas",
+      "startMs": 50235.7,
+      "endMs": 50625
+    },
+    {
+      "text": "a",
+      "startMs": 50635.2,
+      "endMs": 50666
+    },
+    {
+      "text": "mano",
+      "startMs": 50676.2,
+      "endMs": 50922.1
+    },
+    {
+      "text": "por",
+      "startMs": 50932.4,
+      "endMs": 51075.8
+    },
+    {
+      "text": "mi",
+      "startMs": 51086.1,
+      "endMs": 51157.8
+    },
+    {
+      "text": "abuela.",
+      "startMs": 51168,
+      "endMs": 51516.4
+    },
+    {
+      "text": "Fechadas",
+      "startMs": 52233.6,
+      "endMs": 52694.7
+    },
+    {
+      "text": "entre",
+      "startMs": 52704.9,
+      "endMs": 52899.6
+    },
+    {
+      "text": "1998",
+      "startMs": 52909.8,
+      "endMs": 54293
+    },
+    {
+      "text": "y",
+      "startMs": 54303.3,
+      "endMs": 54385.2
+    },
+    {
+      "text": "2004.",
+      "startMs": 54395.5,
+      "endMs": 55102.5
+    },
+    {
+      "text": "No",
+      "startMs": 55819.7,
+      "endMs": 55952.9
+    },
+    {
+      "text": "entendía",
+      "startMs": 55963.1,
+      "endMs": 56373
+    },
+    {
+      "text": "por",
+      "startMs": 56383.2,
+      "endMs": 56536.9
+    },
+    {
+      "text": "qué",
+      "startMs": 56547.1,
+      "endMs": 56639.3
+    },
+    {
+      "text": "mamá",
+      "startMs": 56649.6,
+      "endMs": 56905.7
+    },
+    {
+      "text": "me",
+      "startMs": 56916,
+      "endMs": 56998
+    },
+    {
+      "text": "las",
+      "startMs": 57008.2,
+      "endMs": 57141.4
+    },
+    {
+      "text": "dejaba",
+      "startMs": 57151.6,
+      "endMs": 57500
+    },
+    {
+      "text": "a",
+      "startMs": 57510.2,
+      "endMs": 57530.8
+    },
+    {
+      "text": "mí.",
+      "startMs": 57541,
+      "endMs": 57725.4
+    },
+    {
+      "text": "Hasta",
+      "startMs": 58442.6,
+      "endMs": 58678.3
+    },
+    {
+      "text": "que",
+      "startMs": 58688.5,
+      "endMs": 58780.7
+    },
+    {
+      "text": "abrí",
+      "startMs": 58791,
+      "endMs": 59006.2
+    },
+    {
+      "text": "la",
+      "startMs": 59016.4,
+      "endMs": 59129.1
+    },
+    {
+      "text": "primera.",
+      "startMs": 59139.3,
+      "endMs": 59559.4
+    },
+    {
+      "text": "Querida",
+      "startMs": 60266.4,
+      "endMs": 60614.8
+    },
+    {
+      "text": "hija:",
+      "startMs": 60625,
+      "endMs": 60860.7
+    },
+    {
+      "text": "si",
+      "startMs": 61147.5,
+      "endMs": 61239.7
+    },
+    {
+      "text": "estás",
+      "startMs": 61250,
+      "endMs": 61475.4
+    },
+    {
+      "text": "leyendo",
+      "startMs": 61485.7,
+      "endMs": 61803.3
+    },
+    {
+      "text": "esto,",
+      "startMs": 61813.5,
+      "endMs": 62090.2
+    },
+    {
+      "text": "es",
+      "startMs": 62377,
+      "endMs": 62541
+    },
+    {
+      "text": "porque",
+      "startMs": 62551.2,
+      "endMs": 62745.9
+    },
+    {
+      "text": "no",
+      "startMs": 62756.2,
+      "endMs": 62889.4
+    },
+    {
+      "text": "me",
+      "startMs": 62899.6,
+      "endMs": 62991.8
+    },
+    {
+      "text": "quedó",
+      "startMs": 63002,
+      "endMs": 63217.2
+    },
+    {
+      "text": "otro",
+      "startMs": 63227.5,
+      "endMs": 63473.4
+    },
+    {
+      "text": "remedio.",
+      "startMs": 63483.6,
+      "endMs": 63903.7
+    },
+    {
+      "text": "La",
+      "startMs": 64610.7,
+      "endMs": 64733.6
+    },
+    {
+      "text": "casa",
+      "startMs": 64743.8,
+      "endMs": 65041
+    },
+    {
+      "text": "no",
+      "startMs": 65051.2,
+      "endMs": 65194.7
+    },
+    {
+      "text": "es",
+      "startMs": 65204.9,
+      "endMs": 65358.6
+    },
+    {
+      "text": "tuya.",
+      "startMs": 65368.8,
+      "endMs": 65655.7
+    },
+    {
+      "text": "Nunca",
+      "startMs": 66373,
+      "endMs": 66721.3
+    },
+    {
+      "text": "lo",
+      "startMs": 66731.5,
+      "endMs": 66823.7
+    },
+    {
+      "text": "fue.",
+      "startMs": 66834,
+      "endMs": 67090.2
+    },
+    {
+      "text": "Te",
+      "startMs": 67797.1,
+      "endMs": 67858.6
+    },
+    {
+      "text": "la",
+      "startMs": 67868.8,
+      "endMs": 67950.8
+    },
+    {
+      "text": "presté",
+      "startMs": 67961.1,
+      "endMs": 68237.7
+    },
+    {
+      "text": "para",
+      "startMs": 68248,
+      "endMs": 68401.7
+    },
+    {
+      "text": "que",
+      "startMs": 68411.9,
+      "endMs": 68514.3
+    },
+    {
+      "text": "criaras",
+      "startMs": 68524.6,
+      "endMs": 68862.7
+    },
+    {
+      "text": "a",
+      "startMs": 68873,
+      "endMs": 68903.7
+    },
+    {
+      "text": "tus",
+      "startMs": 68913.9,
+      "endMs": 69108.6
+    },
+    {
+      "text": "hijas,",
+      "startMs": 69118.8,
+      "endMs": 69446.7
+    },
+    {
+      "text": "pero",
+      "startMs": 69702.9,
+      "endMs": 69825.8
+    },
+    {
+      "text": "la",
+      "startMs": 69836.1,
+      "endMs": 69887.3
+    },
+    {
+      "text": "escritura",
+      "startMs": 69897.5,
+      "endMs": 70317.6
+    },
+    {
+      "text": "está",
+      "startMs": 70327.9,
+      "endMs": 70655.8
+    },
+    {
+      "text": "a",
+      "startMs": 70666,
+      "endMs": 70686.5
+    },
+    {
+      "text": "nombre",
+      "startMs": 70696.7,
+      "endMs": 70993.8
+    },
+    {
+      "text": "de",
+      "startMs": 71004.1,
+      "endMs": 71086
+    },
+    {
+      "text": "la",
+      "startMs": 71096.3,
+      "endMs": 71178.2
+    },
+    {
+      "text": "niña.",
+      "startMs": 71188.5,
+      "endMs": 71506.2
+    },
+    {
+      "text": "La",
+      "startMs": 72213.1,
+      "endMs": 72325.8
+    },
+    {
+      "text": "que",
+      "startMs": 72336.1,
+      "endMs": 72428.3
+    },
+    {
+      "text": "se",
+      "startMs": 72438.5,
+      "endMs": 72541
+    },
+    {
+      "text": "quedó",
+      "startMs": 72551.2,
+      "endMs": 72756.1
+    },
+    {
+      "text": "conmigo",
+      "startMs": 72766.4,
+      "endMs": 73166
+    },
+    {
+      "text": "cuando",
+      "startMs": 73176.2,
+      "endMs": 73411.9
+    },
+    {
+      "text": "todos",
+      "startMs": 73422.1,
+      "endMs": 73719.2
+    },
+    {
+      "text": "se",
+      "startMs": 73729.5,
+      "endMs": 73801.2
+    },
+    {
+      "text": "fueron",
+      "startMs": 73811.5,
+      "endMs": 74139.3
+    },
+    {
+      "text": "La",
+      "startMs": 74856.5,
+      "endMs": 74969.2
+    },
+    {
+      "text": "carta",
+      "startMs": 74979.5,
+      "endMs": 75245.9
+    },
+    {
+      "text": "estaba",
+      "startMs": 75256.1,
+      "endMs": 75502
+    },
+    {
+      "text": "firmada",
+      "startMs": 75512.3,
+      "endMs": 75911.9
+    },
+    {
+      "text": "por",
+      "startMs": 75922.1,
+      "endMs": 76065.6
+    },
+    {
+      "text": "mi",
+      "startMs": 76075.8,
+      "endMs": 76168
+    },
+    {
+      "text": "abuela",
+      "startMs": 76178.3,
+      "endMs": 76536.9
+    },
+    {
+      "text": "y",
+      "startMs": 76547.1,
+      "endMs": 76577.9
+    },
+    {
+      "text": "notariada.",
+      "startMs": 76588.1,
+      "endMs": 77131.2
+    },
+    {
+      "text": "La",
+      "startMs": 77848.4,
+      "endMs": 77991.8
+    },
+    {
+      "text": "casa",
+      "startMs": 78002,
+      "endMs": 78381.1
+    },
+    {
+      "text": "era",
+      "startMs": 78391.4,
+      "endMs": 78534.8
+    },
+    {
+      "text": "mía.",
+      "startMs": 78545.1,
+      "endMs": 78862.7
+    },
+    {
+      "text": "Mamá",
+      "startMs": 79569.7,
+      "endMs": 79887.3
+    },
+    {
+      "text": "solo",
+      "startMs": 79897.5,
+      "endMs": 80163.9
+    },
+    {
+      "text": "tenía",
+      "startMs": 80174.2,
+      "endMs": 80512.3
+    },
+    {
+      "text": "el",
+      "startMs": 80522.5,
+      "endMs": 80594.2
+    },
+    {
+      "text": "usufructo.",
+      "startMs": 80604.5,
+      "endMs": 81096.3
+    },
+    {
+      "text": "No",
+      "startMs": 81813.5,
+      "endMs": 81957
+    },
+    {
+      "text": "podía",
+      "startMs": 81967.2,
+      "endMs": 82264.3
+    },
+    {
+      "text": "venderla",
+      "startMs": 82274.6,
+      "endMs": 82715.2
+    },
+    {
+      "text": "ni",
+      "startMs": 82725.4,
+      "endMs": 82848.4
+    },
+    {
+      "text": "transferirla.",
+      "startMs": 82858.6,
+      "endMs": 83514.4
+    },
+    {
+      "text": "El",
+      "startMs": 84231.5,
+      "endMs": 84354.5
+    },
+    {
+      "text": "testamento",
+      "startMs": 84364.8,
+      "endMs": 84805.3
+    },
+    {
+      "text": "que",
+      "startMs": 84815.6,
+      "endMs": 84877
+    },
+    {
+      "text": "acababa",
+      "startMs": 84887.3,
+      "endMs": 85215.2
+    },
+    {
+      "text": "de",
+      "startMs": 85225.4,
+      "endMs": 85317.6
+    },
+    {
+      "text": "leer",
+      "startMs": 85327.9,
+      "endMs": 85543
+    },
+    {
+      "text": "el",
+      "startMs": 85553.3,
+      "endMs": 85635.2
+    },
+    {
+      "text": "abogado",
+      "startMs": 85645.5,
+      "endMs": 86014.3
+    },
+    {
+      "text": "no",
+      "startMs": 86024.6,
+      "endMs": 86198.7
+    },
+    {
+      "text": "valía",
+      "startMs": 86209,
+      "endMs": 86536.9
+    },
+    {
+      "text": "nada.",
+      "startMs": 86547.1,
+      "endMs": 86854.5
+    },
+    {
+      "text": "Al",
+      "startMs": 87571.7,
+      "endMs": 87715.2
+    },
+    {
+      "text": "día",
+      "startMs": 87725.4,
+      "endMs": 87848.4
+    },
+    {
+      "text": "siguiente",
+      "startMs": 87858.6,
+      "endMs": 88227.5
+    },
+    {
+      "text": "fui",
+      "startMs": 88237.7,
+      "endMs": 88452.9
+    },
+    {
+      "text": "a",
+      "startMs": 88463.1,
+      "endMs": 88504.1
+    },
+    {
+      "text": "la",
+      "startMs": 88514.3,
+      "endMs": 88586
+    },
+    {
+      "text": "oficina",
+      "startMs": 88596.3,
+      "endMs": 88985.6
+    },
+    {
+      "text": "con",
+      "startMs": 88995.9,
+      "endMs": 89108.6
+    },
+    {
+      "text": "la",
+      "startMs": 89118.8,
+      "endMs": 89190.5
+    },
+    {
+      "text": "caja.",
+      "startMs": 89200.8,
+      "endMs": 89528.7
+    },
+    {
+      "text": "Mi",
+      "startMs": 90245.9,
+      "endMs": 90348.4
+    },
+    {
+      "text": "hermana",
+      "startMs": 90358.6,
+      "endMs": 90676.2
+    },
+    {
+      "text": "ya",
+      "startMs": 90686.5,
+      "endMs": 90799.2
+    },
+    {
+      "text": "estaba",
+      "startMs": 90809.4,
+      "endMs": 91075.8
+    },
+    {
+      "text": "ahí,",
+      "startMs": 91086.1,
+      "endMs": 91311.5
+    },
+    {
+      "text": "con",
+      "startMs": 91557.4,
+      "endMs": 91680.3
+    },
+    {
+      "text": "un",
+      "startMs": 91690.6,
+      "endMs": 91772.5
+    },
+    {
+      "text": "comprador",
+      "startMs": 91782.8,
+      "endMs": 92223.4
+    },
+    {
+      "text": "y",
+      "startMs": 92233.6,
+      "endMs": 92284.9
+    },
+    {
+      "text": "una",
+      "startMs": 92295.1,
+      "endMs": 92438.5
+    },
+    {
+      "text": "sonrisa",
+      "startMs": 92448.8,
+      "endMs": 92889.3
+    },
+    {
+      "text": "de",
+      "startMs": 92899.6,
+      "endMs": 92981.5
+    },
+    {
+      "text": "dueña.",
+      "startMs": 92991.8,
+      "endMs": 93319.7
+    },
+    {
+      "text": "El",
+      "startMs": 94036.9,
+      "endMs": 94139.3
+    },
+    {
+      "text": "abogado",
+      "startMs": 94149.6,
+      "endMs": 94518.4
+    },
+    {
+      "text": "leyó",
+      "startMs": 94528.7,
+      "endMs": 94805.3
+    },
+    {
+      "text": "la",
+      "startMs": 94815.6,
+      "endMs": 94877
+    },
+    {
+      "text": "escritura",
+      "startMs": 94887.3,
+      "endMs": 95317.6
+    },
+    {
+      "text": "de",
+      "startMs": 95327.9,
+      "endMs": 95409.8
+    },
+    {
+      "text": "mi",
+      "startMs": 95420.1,
+      "endMs": 95522.5
+    },
+    {
+      "text": "abuela.",
+      "startMs": 95532.8,
+      "endMs": 95881.2
+    },
+    {
+      "text": "Revisó",
+      "startMs": 96598.4,
+      "endMs": 96916
+    },
+    {
+      "text": "el",
+      "startMs": 96926.2,
+      "endMs": 97018.4
+    },
+    {
+      "text": "sello,",
+      "startMs": 97028.7,
+      "endMs": 97346.3
+    },
+    {
+      "text": "llamó",
+      "startMs": 97582,
+      "endMs": 97848.3
+    },
+    {
+      "text": "al",
+      "startMs": 97858.6,
+      "endMs": 97950.8
+    },
+    {
+      "text": "notario,",
+      "startMs": 97961.1,
+      "endMs": 98319.7
+    },
+    {
+      "text": "verificó",
+      "startMs": 98545.1,
+      "endMs": 98965.2
+    },
+    {
+      "text": "el",
+      "startMs": 98975.4,
+      "endMs": 99067.6
+    },
+    {
+      "text": "folio.",
+      "startMs": 99077.9,
+      "endMs": 99426.2
+    },
+    {
+      "text": "Después",
+      "startMs": 100133.2,
+      "endMs": 100491.8
+    },
+    {
+      "text": "miró",
+      "startMs": 100502,
+      "endMs": 100717.2
+    },
+    {
+      "text": "a",
+      "startMs": 100727.5,
+      "endMs": 100768.5
+    },
+    {
+      "text": "mi",
+      "startMs": 100778.7,
+      "endMs": 100860.6
+    },
+    {
+      "text": "hermana",
+      "startMs": 100870.9,
+      "endMs": 101219.3
+    },
+    {
+      "text": "y",
+      "startMs": 101229.5,
+      "endMs": 101280.8
+    },
+    {
+      "text": "dijo:",
+      "startMs": 101291,
+      "endMs": 101588.1
+    },
+    {
+      "text": "La",
+      "startMs": 101834,
+      "endMs": 101916
+    },
+    {
+      "text": "casa",
+      "startMs": 101926.2,
+      "endMs": 102182.4
+    },
+    {
+      "text": "no",
+      "startMs": 102192.6,
+      "endMs": 102295.1
+    },
+    {
+      "text": "forma",
+      "startMs": 102305.3,
+      "endMs": 102541
+    },
+    {
+      "text": "parte",
+      "startMs": 102551.2,
+      "endMs": 102807.4
+    },
+    {
+      "text": "de",
+      "startMs": 102817.6,
+      "endMs": 102899.6
+    },
+    {
+      "text": "la",
+      "startMs": 102909.8,
+      "endMs": 103002
+    },
+    {
+      "text": "herencia",
+      "startMs": 103012.3,
+      "endMs": 103340.2
+    },
+    {
+      "text": "de",
+      "startMs": 103350.4,
+      "endMs": 103432.4
+    },
+    {
+      "text": "su",
+      "startMs": 103442.6,
+      "endMs": 103555.3
+    },
+    {
+      "text": "madre.",
+      "startMs": 103565.6,
+      "endMs": 103873
+    },
+    {
+      "text": "Pertenece",
+      "startMs": 104579.9,
+      "endMs": 104989.7
+    },
+    {
+      "text": "a",
+      "startMs": 105000,
+      "endMs": 105030.8
+    },
+    {
+      "text": "su",
+      "startMs": 105041,
+      "endMs": 105133.2
+    },
+    {
+      "text": "hermana",
+      "startMs": 105143.5,
+      "endMs": 105471.3
+    },
+    {
+      "text": "desde",
+      "startMs": 105481.5,
+      "endMs": 105696.7
+    },
+    {
+      "text": "2004",
+      "startMs": 105707,
+      "endMs": 106424.2
+    },
+    {
+      "text": "Mi",
+      "startMs": 107141.4,
+      "endMs": 107264.3
+    },
+    {
+      "text": "hermana",
+      "startMs": 107274.6,
+      "endMs": 107623
+    },
+    {
+      "text": "se",
+      "startMs": 107633.2,
+      "endMs": 107766.4
+    },
+    {
+      "text": "puso",
+      "startMs": 107776.6,
+      "endMs": 108022.5
+    },
+    {
+      "text": "de",
+      "startMs": 108032.8,
+      "endMs": 108125
+    },
+    {
+      "text": "pie.",
+      "startMs": 108135.2,
+      "endMs": 108350.4
+    },
+    {
+      "text": "Eso",
+      "startMs": 109057.4,
+      "endMs": 109344.2
+    },
+    {
+      "text": "es",
+      "startMs": 109354.5,
+      "endMs": 109508.2
+    },
+    {
+      "text": "imposible.",
+      "startMs": 109518.5,
+      "endMs": 110041
+    },
+    {
+      "text": "Mamá",
+      "startMs": 110748,
+      "endMs": 111045.1
+    },
+    {
+      "text": "me",
+      "startMs": 111055.3,
+      "endMs": 111147.5
+    },
+    {
+      "text": "la",
+      "startMs": 111157.8,
+      "endMs": 111239.7
+    },
+    {
+      "text": "dejó",
+      "startMs": 111250,
+      "endMs": 111506.2
+    },
+    {
+      "text": "a",
+      "startMs": 111516.4,
+      "endMs": 111557.4
+    },
+    {
+      "text": "mí",
+      "startMs": 111567.6,
+      "endMs": 111772.5
+    },
+    {
+      "text": "Su",
+      "startMs": 112489.8,
+      "endMs": 112623
+    },
+    {
+      "text": "madre",
+      "startMs": 112633.2,
+      "endMs": 112899.6
+    },
+    {
+      "text": "no",
+      "startMs": 112909.8,
+      "endMs": 113022.5
+    },
+    {
+      "text": "podía",
+      "startMs": 113032.8,
+      "endMs": 113299.2
+    },
+    {
+      "text": "dejar",
+      "startMs": 113309.4,
+      "endMs": 113596.3
+    },
+    {
+      "text": "lo",
+      "startMs": 113606.5,
+      "endMs": 113688.5
+    },
+    {
+      "text": "que",
+      "startMs": 113698.8,
+      "endMs": 113791
+    },
+    {
+      "text": "no",
+      "startMs": 113801.2,
+      "endMs": 113954.9
+    },
+    {
+      "text": "era",
+      "startMs": 113965.2,
+      "endMs": 114108.6
+    },
+    {
+      "text": "suyo",
+      "startMs": 114118.8,
+      "endMs": 114416
+    },
+    {
+      "text": "respondió",
+      "startMs": 114682.4,
+      "endMs": 115102.5
+    },
+    {
+      "text": "él.",
+      "startMs": 115112.7,
+      "endMs": 115266.4
+    },
+    {
+      "text": "El",
+      "startMs": 115983.6,
+      "endMs": 116116.8
+    },
+    {
+      "text": "comprador",
+      "startMs": 116127,
+      "endMs": 116577.9
+    },
+    {
+      "text": "se",
+      "startMs": 116588.1,
+      "endMs": 116690.6
+    },
+    {
+      "text": "fue.",
+      "startMs": 116700.8,
+      "endMs": 116957
+    },
+    {
+      "text": "Mi",
+      "startMs": 117674.2,
+      "endMs": 117776.6
+    },
+    {
+      "text": "hermana",
+      "startMs": 117786.9,
+      "endMs": 118073.8
+    },
+    {
+      "text": "me",
+      "startMs": 118084,
+      "endMs": 118176.2
+    },
+    {
+      "text": "gritó",
+      "startMs": 118186.5,
+      "endMs": 118442.6
+    },
+    {
+      "text": "de",
+      "startMs": 118452.9,
+      "endMs": 118596.3
+    },
+    {
+      "text": "todo:",
+      "startMs": 118606.5,
+      "endMs": 118862.7
+    },
+    {
+      "text": "que",
+      "startMs": 119139.3,
+      "endMs": 119221.3
+    },
+    {
+      "text": "yo",
+      "startMs": 119231.5,
+      "endMs": 119385.2
+    },
+    {
+      "text": "siempre",
+      "startMs": 119395.5,
+      "endMs": 119702.9
+    },
+    {
+      "text": "fui",
+      "startMs": 119713.1,
+      "endMs": 119846.3
+    },
+    {
+      "text": "la",
+      "startMs": 119856.5,
+      "endMs": 119938.5
+    },
+    {
+      "text": "favorita,",
+      "startMs": 119948.8,
+      "endMs": 120389.3
+    },
+    {
+      "text": "que",
+      "startMs": 120666,
+      "endMs": 120758.2
+    },
+    {
+      "text": "me",
+      "startMs": 120768.5,
+      "endMs": 120840.2
+    },
+    {
+      "text": "había",
+      "startMs": 120850.4,
+      "endMs": 121045.1
+    },
+    {
+      "text": "quedado",
+      "startMs": 121055.3,
+      "endMs": 121373
+    },
+    {
+      "text": "con",
+      "startMs": 121383.2,
+      "endMs": 121506.2
+    },
+    {
+      "text": "mamá",
+      "startMs": 121516.4,
+      "endMs": 121752
+    },
+    {
+      "text": "para",
+      "startMs": 121762.3,
+      "endMs": 121926.2
+    },
+    {
+      "text": "quedarme",
+      "startMs": 121936.5,
+      "endMs": 122295.1
+    },
+    {
+      "text": "con",
+      "startMs": 122305.3,
+      "endMs": 122428.3
+    },
+    {
+      "text": "la",
+      "startMs": 122438.5,
+      "endMs": 122510.2
+    },
+    {
+      "text": "casa.",
+      "startMs": 122520.5,
+      "endMs": 122848.4
+    },
+    {
+      "text": "Yo",
+      "startMs": 123565.6,
+      "endMs": 123770.5
+    },
+    {
+      "text": "la",
+      "startMs": 123780.8,
+      "endMs": 123883.2
+    },
+    {
+      "text": "dejé",
+      "startMs": 123893.5,
+      "endMs": 124180.3
+    },
+    {
+      "text": "hablar.",
+      "startMs": 124190.6,
+      "endMs": 124569.7
+    },
+    {
+      "text": "Cuando",
+      "startMs": 125276.6,
+      "endMs": 125471.3
+    },
+    {
+      "text": "terminó,",
+      "startMs": 125481.5,
+      "endMs": 125850.4
+    },
+    {
+      "text": "abrí",
+      "startMs": 126116.8,
+      "endMs": 126342.2
+    },
+    {
+      "text": "la",
+      "startMs": 126352.5,
+      "endMs": 126454.9
+    },
+    {
+      "text": "caja",
+      "startMs": 126465.2,
+      "endMs": 126803.3
+    },
+    {
+      "text": "y",
+      "startMs": 126813.5,
+      "endMs": 126864.8
+    },
+    {
+      "text": "le",
+      "startMs": 126875,
+      "endMs": 126957
+    },
+    {
+      "text": "mostré",
+      "startMs": 126967.2,
+      "endMs": 127295.1
+    },
+    {
+      "text": "la",
+      "startMs": 127305.3,
+      "endMs": 127407.8
+    },
+    {
+      "text": "última",
+      "startMs": 127418,
+      "endMs": 127756.2
+    },
+    {
+      "text": "carta.",
+      "startMs": 127766.4,
+      "endMs": 128135.2
+    },
+    {
+      "text": "Era",
+      "startMs": 128852.5,
+      "endMs": 129088.1
+    },
+    {
+      "text": "para",
+      "startMs": 129098.4,
+      "endMs": 129334
+    },
+    {
+      "text": "ella.",
+      "startMs": 129344.2,
+      "endMs": 129672.1
+    },
+    {
+      "text": "Hija:",
+      "startMs": 130368.8,
+      "endMs": 130666
+    },
+    {
+      "text": "sé",
+      "startMs": 130952.9,
+      "endMs": 131096.3
+    },
+    {
+      "text": "que",
+      "startMs": 131106.5,
+      "endMs": 131209
+    },
+    {
+      "text": "vas",
+      "startMs": 131219.2,
+      "endMs": 131362.7
+    },
+    {
+      "text": "a",
+      "startMs": 131373,
+      "endMs": 131393.5
+    },
+    {
+      "text": "volver",
+      "startMs": 131403.7,
+      "endMs": 131741.8
+    },
+    {
+      "text": "cuando",
+      "startMs": 131752,
+      "endMs": 131967.2
+    },
+    {
+      "text": "ya",
+      "startMs": 131977.5,
+      "endMs": 132141.4
+    },
+    {
+      "text": "no",
+      "startMs": 132151.6,
+      "endMs": 132233.6
+    },
+    {
+      "text": "esté.",
+      "startMs": 132243.8,
+      "endMs": 132530.7
+    },
+    {
+      "text": "No",
+      "startMs": 133248,
+      "endMs": 133463.1
+    },
+    {
+      "text": "te",
+      "startMs": 133473.4,
+      "endMs": 133606.6
+    },
+    {
+      "text": "culpo.",
+      "startMs": 133616.8,
+      "endMs": 133975.4
+    },
+    {
+      "text": "Pero",
+      "startMs": 134692.6,
+      "endMs": 134825.8
+    },
+    {
+      "text": "no",
+      "startMs": 134836,
+      "endMs": 134948.7
+    },
+    {
+      "text": "confundas",
+      "startMs": 134959,
+      "endMs": 135440.5
+    },
+    {
+      "text": "el",
+      "startMs": 135450.8,
+      "endMs": 135532.8
+    },
+    {
+      "text": "cariño",
+      "startMs": 135543,
+      "endMs": 135911.9
+    },
+    {
+      "text": "con",
+      "startMs": 135922.1,
+      "endMs": 136065.6
+    },
+    {
+      "text": "una",
+      "startMs": 136075.8,
+      "endMs": 136188.5
+    },
+    {
+      "text": "escritura.",
+      "startMs": 136198.8,
+      "endMs": 136690.5
+    },
+    {
+      "text": "Si",
+      "startMs": 137397.5,
+      "endMs": 137510.2
+    },
+    {
+      "text": "algún",
+      "startMs": 137520.5,
+      "endMs": 137766.4
+    },
+    {
+      "text": "día",
+      "startMs": 137776.6,
+      "endMs": 137940.5
+    },
+    {
+      "text": "quieres",
+      "startMs": 137950.8,
+      "endMs": 138217.2
+    },
+    {
+      "text": "entrar",
+      "startMs": 138227.5,
+      "endMs": 138504.1
+    },
+    {
+      "text": "a",
+      "startMs": 138514.3,
+      "endMs": 138586
+    },
+    {
+      "text": "esta",
+      "startMs": 138596.3,
+      "endMs": 138780.7
+    },
+    {
+      "text": "casa,",
+      "startMs": 138791,
+      "endMs": 139047.2
+    },
+    {
+      "text": "tendrás",
+      "startMs": 139313.5,
+      "endMs": 139641.4
+    },
+    {
+      "text": "que",
+      "startMs": 139651.6,
+      "endMs": 139743.8
+    },
+    {
+      "text": "pedir",
+      "startMs": 139754.1,
+      "endMs": 140020.5
+    },
+    {
+      "text": "permiso.",
+      "startMs": 140030.8,
+      "endMs": 140461.1
+    },
+    {
+      "text": "Y",
+      "startMs": 141168,
+      "endMs": 141280.7
+    },
+    {
+      "text": "aprender",
+      "startMs": 141291,
+      "endMs": 141680.3
+    },
+    {
+      "text": "a",
+      "startMs": 141690.6,
+      "endMs": 141731.6
+    },
+    {
+      "text": "quedarte",
+      "startMs": 141741.8,
+      "endMs": 142223.3
+    },
+    {
+      "text": "Mi",
+      "startMs": 142940.6,
+      "endMs": 143063.5
+    },
+    {
+      "text": "hermana",
+      "startMs": 143073.8,
+      "endMs": 143432.4
+    },
+    {
+      "text": "se",
+      "startMs": 143442.6,
+      "endMs": 143565.6
+    },
+    {
+      "text": "quedó",
+      "startMs": 143575.8,
+      "endMs": 143811.5
+    },
+    {
+      "text": "callada.",
+      "startMs": 143821.7,
+      "endMs": 144252
+    },
+    {
+      "text": "Tomó",
+      "startMs": 144959,
+      "endMs": 145184.4
+    },
+    {
+      "text": "sus",
+      "startMs": 145194.7,
+      "endMs": 145379.1
+    },
+    {
+      "text": "cosas",
+      "startMs": 145389.3,
+      "endMs": 145727.5
+    },
+    {
+      "text": "y",
+      "startMs": 145737.7,
+      "endMs": 145778.7
+    },
+    {
+      "text": "se",
+      "startMs": 145788.9,
+      "endMs": 145891.4
+    },
+    {
+      "text": "fue.",
+      "startMs": 145901.6,
+      "endMs": 146116.8
+    },
+    {
+      "text": "Esa",
+      "startMs": 146834,
+      "endMs": 147008.2
+    },
+    {
+      "text": "noche",
+      "startMs": 147018.5,
+      "endMs": 147254.1
+    },
+    {
+      "text": "dormí",
+      "startMs": 147264.3,
+      "endMs": 147571.7
+    },
+    {
+      "text": "en",
+      "startMs": 147582,
+      "endMs": 147663.9
+    },
+    {
+      "text": "la",
+      "startMs": 147674.2,
+      "endMs": 147745.9
+    },
+    {
+      "text": "casa",
+      "startMs": 147756.1,
+      "endMs": 147981.5
+    },
+    {
+      "text": "de",
+      "startMs": 147991.8,
+      "endMs": 148063.5
+    },
+    {
+      "text": "mamá",
+      "startMs": 148073.8,
+      "endMs": 148309.4
+    },
+    {
+      "text": "por",
+      "startMs": 148319.7,
+      "endMs": 148463.1
+    },
+    {
+      "text": "primera",
+      "startMs": 148473.4,
+      "endMs": 148760.2
+    },
+    {
+      "text": "vez",
+      "startMs": 148770.5,
+      "endMs": 148944.7
+    },
+    {
+      "text": "en",
+      "startMs": 148954.9,
+      "endMs": 149047.1
+    },
+    {
+      "text": "ocho",
+      "startMs": 149057.4,
+      "endMs": 149272.5
+    },
+    {
+      "text": "años",
+      "startMs": 149282.8,
+      "endMs": 149528.7
+    },
+    {
+      "text": "sin",
+      "startMs": 149538.9,
+      "endMs": 149672.1
+    },
+    {
+      "text": "tener",
+      "startMs": 149682.4,
+      "endMs": 149907.8
+    },
+    {
+      "text": "que",
+      "startMs": 149918,
+      "endMs": 150000
+    },
+    {
+      "text": "levantarme",
+      "startMs": 150010.2,
+      "endMs": 150461.1
+    },
+    {
+      "text": "a",
+      "startMs": 150471.3,
+      "endMs": 150522.5
+    },
+    {
+      "text": "revisar",
+      "startMs": 150532.8,
+      "endMs": 150911.9
+    },
+    {
+      "text": "si",
+      "startMs": 150922.1,
+      "endMs": 151014.3
+    },
+    {
+      "text": "respiraba.",
+      "startMs": 151024.6,
+      "endMs": 151516.4
+    },
+    {
+      "text": "Al",
+      "startMs": 152233.6,
+      "endMs": 152366.8
+    },
+    {
+      "text": "día",
+      "startMs": 152377,
+      "endMs": 152500
+    },
+    {
+      "text": "siguiente",
+      "startMs": 152510.2,
+      "endMs": 152899.6
+    },
+    {
+      "text": "puse",
+      "startMs": 152909.8,
+      "endMs": 153145.5
+    },
+    {
+      "text": "las",
+      "startMs": 153155.8,
+      "endMs": 153299.2
+    },
+    {
+      "text": "cartas",
+      "startMs": 153309.4,
+      "endMs": 153647.5
+    },
+    {
+      "text": "en",
+      "startMs": 153657.8,
+      "endMs": 153739.7
+    },
+    {
+      "text": "un",
+      "startMs": 153750,
+      "endMs": 153852.5
+    },
+    {
+      "text": "marco.",
+      "startMs": 153862.7,
+      "endMs": 154200.8
+    },
+    {
+      "text": "No",
+      "startMs": 154918,
+      "endMs": 155092.2
+    },
+    {
+      "text": "las",
+      "startMs": 155102.5,
+      "endMs": 155256.2
+    },
+    {
+      "text": "guardé",
+      "startMs": 155266.4,
+      "endMs": 155543
+    },
+    {
+      "text": "por",
+      "startMs": 155553.3,
+      "endMs": 155686.5
+    },
+    {
+      "text": "el",
+      "startMs": 155696.7,
+      "endMs": 155788.9
+    },
+    {
+      "text": "dinero.",
+      "startMs": 155799.2,
+      "endMs": 156168
+    },
+    {
+      "text": "Las",
+      "startMs": 156875,
+      "endMs": 157028.7
+    },
+    {
+      "text": "guardé",
+      "startMs": 157038.9,
+      "endMs": 157305.3
+    },
+    {
+      "text": "porque",
+      "startMs": 157315.6,
+      "endMs": 157530.7
+    },
+    {
+      "text": "mi",
+      "startMs": 157541,
+      "endMs": 157633.2
+    },
+    {
+      "text": "abuela,",
+      "startMs": 157643.5,
+      "endMs": 157940.6
+    },
+    {
+      "text": "desde",
+      "startMs": 158237.7,
+      "endMs": 158442.6
+    },
+    {
+      "text": "1998,",
+      "startMs": 158452.9,
+      "endMs": 159733.6
+    },
+    {
+      "text": "sabía",
+      "startMs": 159969.2,
+      "endMs": 160327.9
+    },
+    {
+      "text": "quién",
+      "startMs": 160338.1,
+      "endMs": 160594.3
+    },
+    {
+      "text": "iba",
+      "startMs": 160604.5,
+      "endMs": 160768.4
+    },
+    {
+      "text": "a",
+      "startMs": 160778.7,
+      "endMs": 160819.7
+    },
+    {
+      "text": "quedarse.",
+      "startMs": 160829.9,
+      "endMs": 161291
+    },
+    {
+      "text": "Y",
+      "startMs": 162008.2,
+      "endMs": 162090.2
+    },
+    {
+      "text": "no",
+      "startMs": 162100.4,
+      "endMs": 162284.8
+    },
+    {
+      "text": "era",
+      "startMs": 162295.1,
+      "endMs": 162459
+    },
+    {
+      "text": "la",
+      "startMs": 162469.2,
+      "endMs": 162561.5
+    },
+    {
+      "text": "que",
+      "startMs": 162571.7,
+      "endMs": 162674.2
+    },
+    {
+      "text": "tenía",
+      "startMs": 162684.4,
+      "endMs": 162971.3
+    },
+    {
+      "text": "los",
+      "startMs": 162981.5,
+      "endMs": 163125
+    },
+    {
+      "text": "papeles.",
+      "startMs": 163135.2,
+      "endMs": 163657.8
+    },
+    {
+      "text": "Era",
+      "startMs": 164375,
+      "endMs": 164579.9
+    },
+    {
+      "text": "la",
+      "startMs": 164590.2,
+      "endMs": 164692.6
+    },
+    {
+      "text": "que",
+      "startMs": 164702.9,
+      "endMs": 164795.1
+    },
+    {
+      "text": "se",
+      "startMs": 164805.3,
+      "endMs": 164907.8
+    },
+    {
+      "text": "quedaba.",
+      "startMs": 164918,
+      "endMs": 165327.9
+    }
+  ]
+}
