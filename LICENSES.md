@@ -2,7 +2,7 @@
 
 ## Código
 
-Proyecto privado. Remotion tiene licencia gratuita para individuos y empresas de hasta 3 personas. Revisá los términos de Remotion antes de escalar el equipo.
+Código propietario, todos los derechos reservados. El repositorio es público para consulta y uso del autor; no se concede licencia de reutilización. Remotion tiene licencia gratuita para individuos y empresas de hasta 3 personas. Revisá los términos de Remotion antes de escalar el equipo.
 
 ## Fuentes
 
@@ -108,5 +108,6 @@ Las demás se reutilizaron de los casos anteriores; están listadas en el manife
 
 ## Contenido
 
+- Avatar `brand/avatar-hf.png`: generado para este proyecto.
 - Guion original de ficción. Cualquier parecido con personas reales es coincidencia.
 - Disclosure: “Historia de ficción. Contenido generado con IA.”
