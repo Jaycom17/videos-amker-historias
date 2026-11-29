@@ -42,9 +42,9 @@ Requisitos:
 ```bash
 pnpm install
 python -m pip install edge-tts
+pnpm sync                 # copia el proyecto activo a public/
+pnpm check
 pnpm dev                  # Remotion Studio
-pnpm schema:build
-pnpm sync
 pnpm still                # poster de control
 pnpm render               # render del proyecto activo
 pnpm cover                # portada 9:16
@@ -62,6 +62,7 @@ git clone https://github.com/Jaycom17/videos-amker-historias.git
 cd videos-amker-historias
 pnpm install
 python -m pip install edge-tts
+pnpm sync
 pnpm check
 pnpm dev
 ```

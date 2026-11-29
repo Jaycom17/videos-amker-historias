@@ -76,7 +76,10 @@ pnpm check
 
 ## Ver un proyecto
 
+Antes de abrir Studio, sincronizá el proyecto activo (copia storyboard, audio y visuales a `apps/studio/public/`):
+
 ```bash
+pnpm sync
 pnpm dev
 ```
 
